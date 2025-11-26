@@ -12,22 +12,22 @@ module.exports = {
         name: 'Alice',
         email: 'alice@example.com',
         password: 'password1',
-        createdAt: new Date(),
-        updatedAt: new Date()
+        carrera: 'Ingeniería Informática',
+        foto: 'https://example.com/alice.jpg'
       },
       {
         name: 'Bob',
         email: 'bob@example.com',
         password: 'password2',
-        createdAt: new Date(),
-        updatedAt: new Date()
+        carrera: 'Arquitectura',
+        foto: 'https://example.com/bob.jpg'
       },
       {
         name: 'Carlos',
         email: 'carlos@example.com',
         password: 'password3',
-        createdAt: new Date(),
-        updatedAt: new Date()
+        carrera: 'Medicina',
+        foto: 'https://example.com/carlos.jpg'
       }
     ], {});
   },

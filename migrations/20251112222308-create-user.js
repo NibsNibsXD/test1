@@ -18,14 +18,13 @@ module.exports = {
       password: {
         type: Sequelize.STRING
       },
-      createdAt: {
-        allowNull: false,
-        type: Sequelize.DATE
+      carrera: {
+        type: Sequelize.STRING
       },
-      updatedAt: {
-        allowNull: false,
-        type: Sequelize.DATE
+      foto: {
+        type: Sequelize.STRING
       }
+      // createdAt/updatedAt removed intentionally to use no-timestamps model
     });
   },
   async down(queryInterface, Sequelize) {

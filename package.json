@@ -1,14 +1,17 @@
 {
   "scripts": {
+    "start": "node ./campusConnect-api/bin/www",
     "migrate": "npx sequelize-cli db:migrate",
     "seed": "npx sequelize-cli db:seed:all"
   },
   "dependencies": {
     "dotenv": "^17.2.3",
+    "bcryptjs": "^2.4.3",
     "pg": "^8.16.3",
     "pg-hstore": "^2.3.4",
     "sequelize": "^6.37.7",
-    "sequelize-cli": "^6.6.3"
+    "sequelize-cli": "^6.6.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
   }
 }
-
