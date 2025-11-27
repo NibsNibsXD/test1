@@ -6,6 +6,7 @@ var logger = require('morgan');
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
+var publicacionesRouter = require('./routes/publicaciones');
 var swaggerJsDoc = require('swagger-jsdoc');
 var swaggerUi = require('swagger-ui-express');
 
@@ -46,6 +47,7 @@ app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(specs));
 
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
+app.use('/publicaciones', publicacionesRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
